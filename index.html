@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>盒模型新闻资讯页面</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft Yahei", sans-serif;
+}
+
+a{text-decoration:none;color:#333;}
+a:hover{color:blue;}
+a:visited{color:#a32267;}
+
+.container {
+    width: 1800px;
+    margin: 30px auto;
+    border: 1px solid #ccc;
+    padding: 22px;
+}
+
+.breadcrumb {
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 22px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.breadcrumb .channel {
+    background: #0099ff;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 22px 0;
+}
+
+.content {
+    overflow: hidden;
+}
+
+.left-news {
+    width: 50%;
+    float: left;
+}
+
+.news-item {
+    margin-bottom: 45px;
+    overflow: hidden;
+}
+
+.news-item h4 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.news-img {
+    overflow: hidden;
+    margin-bottom: 22px;
+}
+
+.news-img img {
+    width: 48%;
+    height: 195px;
+    float: left;
+    margin-right: 4%;
+    border: 1px solid #eee;
+    object-fit: cover;
+}
+
+.news-img img:last-child {
+    margin-right: 0;
+}
+
+.author {
+    font-size: 18px;
+    color: #999;
+    clear: both;
+}
+
+.right-hot {
+    width: 45%;
+    float: right;
+}
+
+.right-hot h3 {
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.hot-item {
+    margin-bottom: 30px;
+}
+
+.hot-item a {
+    font-size: 21px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.hot-item img {
+    width: 80%;
+    height: 225px;
+    border: 1px solid #eee;
+    object-fit: cover;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="breadcrumb">
+        频道 <span class="channel">科技</span> &gt; 太空探测
+    </div>
+
+    <hr>
+
+    <div class="content">
+        <div class="left-news">
+            <div class="news-item">
+                <h4>飞行了200多亿公里的旅行者1号，为何不会撞上小行星</h4>
+                <div class="news-img">
+                    <img src="https://picsum.photos/300/120?1" alt="旅行者1号探测器">
+                    <img src="https://picsum.photos/300/120?2" alt="外太空景象">
+                </div>
+                <div class="author">每日资讯 刚刚 ·关注</div>
+            </div>
+
+            <div class="news-item">
+                <h4>欧洲探测器从4亿公里外传回多张照片</h4>
+                <div class="news-img">
+                    <img src="https://picsum.photos/300/120?3" alt="欧洲探测器">
+                    <img src="https://picsum.photos/300/120?4" alt="星球照片">
+                </div>
+                <div class="author">百日读记 2分钟前 ·关注</div>
+            </div>
+
+            <div class="news-item">
+                <h4>为什么太空没有氧气，陨石仍然能够燃烧</h4>
+                <div class="news-img">
+                    <img src="https://picsum.photos/300/120?5" alt="陨石燃烧">
+                    <img src="https://picsum.photos/300/120?6" alt="大气层摩擦">
+                </div>
+                <div class="author">通晓社会 5分钟前 ·关注</div>
+            </div>
+        </div>
+
+        <div class="right-hot">
+            <h3>热文推荐</h3>
+
+            <div class="hot-item">
+                <a href="https://m.baidu.com/bh/m/detail/ar_10032154304845685674" target="_blank">研究表明：人类的自然寿命为120岁</a>
+                <img src="https://picsum.photos/400/150?7" alt="人类寿命研究">
+            </div>
+
+            <div class="hot-item">
+                <a href="https://feeds-drcn.cloud.huawei.com.cn/landingpage/latest?docid=10515329f5b5eadbb4f267f79d462e2b2f30153&to_app=hwbrowser&dy_scenario=relate&tn=06a35fb7956bb4fbc7226d08a2f9b01c622ce5e95e336039d928790e485530a5&channel=HW_JINGXUAN_ZH&ctype=news&cpid=666&r=CN#/" target="_blank">白墙脏了不用重新刷，一个窍门擦干净</a>
+                <img src="https://picsum.photos/400/150?8" alt="清洁白墙小技巧">
+            </div>
+
+            <div class="hot-item">
+                <a href="https://k.sina.com.cn/article_7059357992_1a4c5412800100xb4a.html" target="_blank">俗语“八月十二用一宝，四季无烦恼”</a>
+                <img src="https://picsum.photos/400/150?9" alt="传统民俗俗语">
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
